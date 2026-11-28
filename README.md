@@ -49,5 +49,4 @@ Os serviços precisam subir **depois** do servidor de nomes.
 - Calculadora: `ADD|SUB|MUL|DIV a b` -> `OK resultado` ou `ERROR ...`
 
 ## Integrantes
-- Nome 1
-- Nome 2
+- Kaylanne Eduarda
